@@ -1,6 +1,5 @@
 # Check List
 
-**===========================================**
 
 ## Easy----->Difficult
 
@@ -35,11 +34,44 @@ Place Holder Tex
 
 ### Disable Guest User
        `sudo nano /ect/lightdm/lightdm.conf`,
-          Add line `allow-guest=false` to lightdm.cong
+          Add line `allow-guest=false` to lightdm.conf
+
+### Disable Root access with ssh
+
+       `sudo nano /etc/ssh/sshd_config`
+
+Set all listed lines to "**no**"
+
+    PermitRootLogin no
+
+    ChallengeResponseAuthentication no
+
+    PasswordAuthentication no   
+
+    UsePAM no 
+
+    PermitEmptyPasswords no
+
+### Remove anything Samba Related
+
+       `apt-get remove .*samba.* .*smb.*`
+
+### Remove Any Hacking Tools
+
+       `find /home/ -type f \( -name "*.tar.gz" -o -name "*.tgz" -o -name "*.zip" -o -name "*.deb" \)`
+
+### Remove Media Files (Music & Videos)
+
+       `find /home/ -type f \( -name "*.mp3" -o -name "*.mp4" \)`
+
+### Check All Services 
+
+       `service --status-all`
+
 
 ***
 
-
-
+# Sources 
+[Bobpaw Checklist](https://gist.github.com/bobpaw/a0b6828a5cfa31cfe9007b711a36082f#file-checklist-md)
 
 
