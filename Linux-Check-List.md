@@ -15,7 +15,7 @@ Place Holder Tex
 
        `sudo apt-get update && apt-get upgrade && apt-get dist-upgrade`
 
-### Enable Fire Wall
+### Install & Enable Fire Wall
 
        `sudo apt-get install ufw && ufw enable`
 
