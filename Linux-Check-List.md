@@ -30,10 +30,15 @@ Place Holder Tex
             change the values of PASS_WARN_AGE (X Amount) to 14   
 
 ### Add a minimum password length, password history, and add complexity requirement
+
        `sudo nano /etc/login.defs`
+
             Add “ minlen=8 ” to the end of the line that has “ pam_unix.so ” in it
+
             Add  “ remember=5 “ to the end of the line that has “ pam_unix.so “ in it
+
             Locate the line that has pam.cracklib.so in it. If you cannot find that line, install   cracklib with “ sudo apt-get install libpam-cracklib “
+
             Add “ ucredit=-1 lcredit=-1 dcredit=-1 ocredit=- “ to the end of that line
 
 ### Lock Root User
