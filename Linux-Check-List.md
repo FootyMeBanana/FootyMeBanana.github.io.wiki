@@ -35,10 +35,9 @@ Place Holder Tex
 
             Add `minlen=8` to the end of the line that has `pam_unix.so` in it
 
-            Add `remember=5` to the end of the line that has `pam_unix.so` in it
+            Add `remember=5` to the end of the line that has `pam_unix.sp` in it
 
-            Locate the line that has `pam.cracklib.so` in it. If you cannot find that line, install cracklib with `sudo apt-get install libpam-cracklib`
-
+            Locate the line that has `pam_cracklib.so` in it. If you cannot find that line, install cracklib with `sudo apt-get install libpam-cracklib`
             Add `ucredit=-1 lcredit=-1 dcredit=-1 ocredit=-` to the end of that line
 
 ### Lock Root User
