@@ -17,6 +17,10 @@
 ***
 ## Command Prompt:
 
+### BECOME ROOT
+
+       `sudo -i` or `su -`
+
 ### Update EVERYTHING!!
 
        `sudo apt-get update && apt-get upgrade && apt-get dist-upgrade`
