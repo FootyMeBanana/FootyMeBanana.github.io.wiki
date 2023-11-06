@@ -25,6 +25,28 @@
 
        `sudo apt-get install ufw && ufw enable`
 
+### Adding User
+
+       `sudo useradd [USERNAME]`
+
+### Changing Or Adding Password
+
+       `sudo passed [USERNAME]`
+
+### Remove User
+
+       `sudo userdel [USERNAME]`
+
+### Give User Sudo Privileges
+
+       `sudo usermod -aG sudo [USERNAME]`
+
+### Remove Sudo Privileges From User
+
+       `sudo deluser [USERNAME] sudo`
+
+### Removing User
+
 ### Change Password Setting
 
        `sudo nano /etc/login.defs`      
