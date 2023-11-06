@@ -4,7 +4,9 @@
 ## Easy----->Difficult
 
 ## Terms & Common Commands:
-Place Holder Tex
+   `sudo` Run Command As Administrator
+   `nano` Open An Edit A Text File
+   `apt-get` Used to Download, Install, & Update Application In Linux 
 ***
 ## GUI:
 (Place Holder text)
