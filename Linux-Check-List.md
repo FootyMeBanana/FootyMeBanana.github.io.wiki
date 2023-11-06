@@ -27,25 +27,23 @@
 
 ### Adding User
 
-       `sudo useradd [USERNAME]`
+      `sudo useradd [USERNAME]`
 
 ### Changing Or Adding Password
 
-       `sudo passed [USERNAME]`
+      `sudo passed [USERNAME]`
 
 ### Remove User
 
-       `sudo userdel [USERNAME]`
+      `sudo userdel [USERNAME]`
 
 ### Give User Sudo Privileges
 
-       `sudo usermod -aG sudo [USERNAME]`
+      `sudo usermod -aG sudo [USERNAME]`
 
 ### Remove Sudo Privileges From User
 
-       `sudo deluser [USERNAME] sudo`
-
-### Removing User
+      `sudo deluser [USERNAME] sudo`
 
 ### Change Password Setting
 
