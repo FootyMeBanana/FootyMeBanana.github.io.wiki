@@ -77,6 +77,10 @@
        `sudo nano /ect/lightdm/lightdm.conf`,
           Add line `allow-guest=false` to lightdm.conf
 
+### Modifying Users
+
+       `usermod [USERNAME]`
+
 ### Disable Root access with ssh
 
        `sudo nano /etc/ssh/sshd_config`
@@ -104,6 +108,10 @@ Set all listed lines to "**no**"
 ### Remove Media Files (Music & Videos)
 
        `find /home/ -type f \( -name "*.mp3" -o -name "*.mp4" \)`
+
+### Find Hidden Files
+
+       `ls -a`
 
 ### Check All Services 
 
