@@ -79,7 +79,7 @@
 
 ### Modifying Users
 
-       `usermod [USERNAME]`
+       `sudo usermod [USERNAME]`
 
 ### Disable Root access with ssh
 
@@ -111,7 +111,7 @@ Set all listed lines to "**no**"
 
 ### Find Hidden Files
 
-       `ls -a`
+       `ls -a`
 
 ### Check All Services 
 
